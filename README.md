@@ -82,17 +82,30 @@
 </details>
 
 <details>
-<summary>🛒 <b>Despensa Simple El Tato</b> — Gestión Comercial Offline-First · <code>Vanilla JS</code></summary>
+<summary>🗜️ <b>Optimizador Multimedia</b> — Compresor GUI/CLI & Detector SHA-256 · <code>Python + FFmpeg</code></summary>
 <br/>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 
-- Aplicación web en uso real para un comercio minorista: control de **stock, ventas, compras y deudas**.
-- Arquitectura ligera sin frameworks ni backend, con persistencia en `LocalStorage`.
+- Compresión batch de imágenes, video y audio con **3 niveles ajustables** preservando metadatos de fecha.
+- Detector de archivos duplicados por **hash SHA-256** con interfaz gráfica oscura y modo CLI.
 
-[![Ver Repo](https://img.shields.io/badge/Ver_Repositorio-181717?style=flat-square&logo=github)](https://github.com/HugoAleOlguin/Despensa-Simple-El-Tato)
+[![Ver Repo](https://img.shields.io/badge/Ver_Repositorio-181717?style=flat-square&logo=github)](https://github.com/HugoAleOlguin/optimizador-multimedia)
+
+</details>
+
+<details>
+<summary>🎸 <b>UKEREC</b> — Reconocedor de Acordes en Tiempo Real · <code>Python DSP</code> · <code>&lt;100 ms</code></summary>
+<br/>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![DSP](https://img.shields.io/badge/Audio_DSP-00FF88?style=flat-square)
+
+- Reconocimiento de acordes de ukelele en tiempo real con latencia **&lt;100 ms** usando **Spectral Peak Picking** e interpolación parabólica.
+- Salida dual en cifrado americano (`C`, `Am`, `G7`) y solfeo latino (`Do Mayor`, `La menor`), con suite de tests en `pytest`.
+
+[![Ver Repo](https://img.shields.io/badge/Ver_Repositorio-181717?style=flat-square&logo=github)](https://github.com/HugoAleOlguin/ukerec-ukelele-chords)
 
 </details>
 
