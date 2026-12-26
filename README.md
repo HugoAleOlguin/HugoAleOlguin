@@ -1,132 +1,52 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=26&duration=3000&pause=1000&color=00FF88&center=true&width=600&lines=Hola%2C+soy+Hugo+Olguin;Software+Developer;JavaScript+%2F+TypeScript+%2F+Python+%2F+Go;Building+tools+that+work" alt="Typing SVG" />
+# Hugo Olguin
 
-<br/>
+**Software Developer · Mendoza, Argentina**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+Desarrollo herramientas prácticas y ligeras sin bloat innecesario: extensiones de navegador, utilidades CLI/TUI nativas, aplicaciones web offline-first y sistemas en red local.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-hugoaleolguin.github.io-00FF88?style=flat-square&logo=googlechrome&logoColor=black)](https://hugoaleolguin.github.io)
+[![Email](https://img.shields.io/badge/Email-hugod.ies9012%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:hugod.ies9012@gmail.com)
+[![GitHub Followers](https://img.shields.io/github/followers/HugoAleOlguin?style=flat-square&color=181717&logo=github)](https://github.com/HugoAleOlguin?tab=followers)
 
 </div>
 
 ---
 
-Desarrollador de Software (Mendoza, Argentina). Trabajo principalmente con **JavaScript/TypeScript, Python, Go y Kotlin**, priorizando soluciones simples, rápidas y sin dependencias innecesarias. Me enfoco en crear herramientas CLI/TUI, extensiones de navegador, aplicaciones web y sistemas de gestión orientados a resolver problemas reales.
+### Stack técnico
+
+| Área | Tecnologías |
+| :--- | :--- |
+| **CLI / Sistemas** | `Go` · `Python` · `C++` · `Sockets TCP/IP` |
+| **Web & Extensiones** | `TypeScript` · `JavaScript (Vanilla)` · `HTML5` · `CSS3` · `WebExtensions API` |
+| **Mobile** | `Kotlin` · `Android SDK` |
+| **Visión & Herramientas** | `OpenCV` · `MediaPipe` · `Git` · `GitHub Actions` |
 
 ---
 
-## Proyectos destacados
+### Proyectos destacados
+
+| Proyecto | Qué resuelve & Arquitectura | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Scribd Downloader Premium** | Extensión para Chrome y Firefox que exporta documentos públicos de Scribd a PDF 100% en el cliente, con modo escaneo HQ página por página y descarga directa. **230+ ★ · 6 releases.** | `JavaScript` `WebExtensions` | [Repo](https://github.com/HugoAleOlguin/Scribd-Downloader-Premium) · [Releases](https://github.com/HugoAleOlguin/Scribd-Downloader-Premium/releases) |
+| **Anime-CMD (v2.0)** | CLI/TUI nativa compilada en Go (~7.5 MB, arranque en ~27 ms) con interfaz interactiva integrada para buscar y reproducir en MPV/VLC sin navegador. | `Go` `Python` `TUI` | [Repo](https://github.com/HugoAleOlguin/Anime-CMD) |
+| **Dino Online 1v1** | Versión PvP multijugador en tiempo real del Dino de Chrome con salas online y sincronización de puntajes. | `TypeScript` `Multiplayer` | [Repo](https://github.com/HugoAleOlguin/Dino-Online-1v1) |
+| **Despensa Simple El Tato** | Sistema web de gestión comercial (ventas, stock, compras y deudas) en uso real, construido con almacenamiento local sin backend. | `JavaScript` `LocalStorage` | [Repo](https://github.com/HugoAleOlguin/Despensa-Simple-El-Tato) |
+| **Mano Musical** | Instrumento virtual por visión artificial: detecta gestos de la mano por webcam y dispara notas con síntesis de audio dinámica. | `Python` `MediaPipe` `OpenCV` | [Repo](https://github.com/HugoAleOlguin/Mano_Musical) |
+| **Ruleta Rusa LAN** | Juego multijugador en red local implementado desde cero sobre sockets TCP/IP con manejo de salas y turnos. | `Python` `Sockets` | [Repo](https://github.com/HugoAleOlguin/Ruleta-Rusa-Lan) |
+| **Cancionero Digital** | Aplicación móvil nativa para organizar y consultar repertorios musicales desde Android. | `Kotlin` `Android` | [Repo](https://github.com/HugoAleOlguin/Cancionero-Digital) |
 
 <details>
-<summary><b>Scribd Downloader Premium</b> — JavaScript · Extensión de navegador (Chrome & Firefox)</summary>
+<summary><b>Capturas de pantalla</b></summary>
 <br>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Chrome](https://img.shields.io/badge/Chrome-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
-![Firefox](https://img.shields.io/badge/Firefox-FF7139?style=flat-square&logo=firefox-browser&logoColor=white)
-![Releases](https://img.shields.io/github/v/release/HugoAleOlguin/Scribd-Downloader-Premium?style=flat-square&color=00FF88&label=última+versión)
+| Scribd Downloader Premium | Despensa Simple |
+| :---: | :---: |
+| <img src="https://hugoaleolguin.github.io/assets/screenshots/scribd/scribd%20(1).png" width="360" alt="Scribd Downloader Premium" /> | <img src="https://hugoaleolguin.github.io/assets/screenshots/despensa/despensa%20(1).png" width="360" alt="Despensa Simple" /> |
 
-<img src="https://hugoaleolguin.github.io/assets/screenshots/scribd/scribd%20(1).png" width="380" alt="Scribd Downloader Premium" />
-
-Extensión para Chrome y Firefox que agrega un panel flotante en Scribd para exportar documentos públicos como PDF. Procesamiento 100% local en el navegador, con modo de escaneo de alta calidad página por página y descarga del PDF original cuando está disponible.
-
-[**Ver repositorio →**](https://github.com/HugoAleOlguin/Scribd-Downloader-Premium)
-
----
+| Mano Musical | Ruleta Rusa LAN |
+| :---: | :---: |
+| <img src="https://hugoaleolguin.github.io/assets/screenshots/mano/mano (1).png" width="360" alt="Mano Musical" /> | <img src="https://hugoaleolguin.github.io/assets/screenshots/ruleta/ruleta%20(1).png" width="360" alt="Ruleta Rusa LAN" /> |
 
 </details>
-
-<details>
-<summary><b>Anime-CMD</b> — Go · Python · CLI / TUI</summary>
-<br>
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-Herramienta de línea de comandos con interfaz TUI integrada en Go (binario nativo ligero con arranque en milisegundos) para buscar y reproducir contenido multimedia en español directamente desde MPV o VLC sin depender de navegadores.
-
-[**Ver repositorio →**](https://github.com/HugoAleOlguin/Anime-CMD)
-
----
-
-</details>
-
-<details>
-<summary><b>Dino Online 1v1</b> — TypeScript · Multijugador en tiempo real</summary>
-<br>
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-Versión competitiva multijugador 1v1 en tiempo real inspirada en el clásico Dino de Chrome, con sincronización de salas, puntajes en vivo y sistema de partidas online.
-
-[**Ver repositorio →**](https://github.com/HugoAleOlguin/Dino-Online-1v1)
-
----
-
-</details>
-
-<details>
-<summary><b>Despensa Simple</b> — JavaScript · HTML · LocalStorage</summary>
-<br>
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-E34C26?style=flat-square&logo=html5&logoColor=white)
-![Stars](https://img.shields.io/github/stars/HugoAleOlguin/Despensa-Simple-El-Tato?style=flat-square&color=F7DF1E)
-
-<img src="https://hugoaleolguin.github.io/assets/screenshots/despensa/despensa%20(1).png" width="380" alt="Despensa Simple" />
-
-Aplicación web de gestión de stock y caja para comercio minorista. Registra ventas, compras, deudas y gastos con CRUD completo en JavaScript puro y almacenamiento local.
-
-[**Ver repositorio →**](https://github.com/HugoAleOlguin/Despensa-Simple-El-Tato)
-
----
-
-</details>
-
-<details>
-<summary><b>Mano Musical</b> — Python · MediaPipe · OpenCV</summary>
-<br>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-FF6F00?style=flat-square&logo=google&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
-<img src="https://hugoaleolguin.github.io/assets/screenshots/mano/mano (1).png" width="380" alt="Mano Musical" />
-
-Instrumento virtual por visión artificial que detecta gestos de la mano mediante cámara web en tiempo real y dispara notas musicales con síntesis de audio dinámica.
-
-[**Ver repositorio →**](https://github.com/HugoAleOlguin/Mano_Musical)
-
----
-
-</details>
-
-<details>
-<summary><b>Ruleta Rusa LAN</b> — Python · Sockets · Networking</summary>
-<br>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Sockets](https://img.shields.io/badge/Sockets-FF5722?style=flat-square)
-![Stars](https://img.shields.io/github/stars/HugoAleOlguin/Ruleta-Rusa-Lan?style=flat-square&color=F7DF1E)
-
-<img src="https://hugoaleolguin.github.io/assets/screenshots/ruleta/ruleta%20(1).png" width="380" alt="Ruleta Rusa LAN" />
-
-Juego multijugador en red local desarrollado con Python puro y sockets TCP/IP para gestionar salas, turnos y estado compartido entre clientes.
-
-[**Ver repositorio →**](https://github.com/HugoAleOlguin/Ruleta-Rusa-Lan)
-
-</details>
-
----
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-00FF88?style=for-the-badge&logo=googlechrome&logoColor=black)](https://hugoaleolguin.github.io)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hugod.ies9012@gmail.com)
-
-</div>
