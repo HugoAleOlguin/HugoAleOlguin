@@ -1,52 +1,147 @@
 <div align="center">
 
-# Hugo Olguin
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a2e22,100:00ff88&height=180&section=header&text=Hugo%20Olguin&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20Mendoza%2C%20Argentina&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Header" />
 
-**Software Developer · Mendoza, Argentina**
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00FF88&center=true&vCenter=true&width=620&lines=Extensiones+de+Navegador+%C2%B7+CLI%2FTUI+Nativas;Apps+Web+Offline-First+%C2%B7+Sistemas+en+Red+Local;JavaScript+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Go+%C2%B7+Kotlin" alt="Typing SVG" />
+</a>
 
-Desarrollo herramientas prácticas y ligeras sin bloat innecesario: extensiones de navegador, utilidades CLI/TUI nativas, aplicaciones web offline-first y sistemas en red local.
+<br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-hugoaleolguin.github.io-00FF88?style=flat-square&logo=googlechrome&logoColor=black)](https://hugoaleolguin.github.io)
-[![Email](https://img.shields.io/badge/Email-hugod.ies9012%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:hugod.ies9012@gmail.com)
-[![GitHub Followers](https://img.shields.io/github/followers/HugoAleOlguin?style=flat-square&color=181717&logo=github)](https://github.com/HugoAleOlguin?tab=followers)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-hugoaleolguin.github.io-00FF88?style=for-the-badge&logo=googlechrome&logoColor=0d1117)](https://hugoaleolguin.github.io)
+[![Email](https://img.shields.io/badge/EMAIL-Contactar-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hugod.ies9012@gmail.com)
+[![Followers](https://img.shields.io/github/followers/HugoAleOlguin?label=Followers&style=for-the-badge&logo=github&color=21262d&labelColor=0d1117)](https://github.com/HugoAleOlguin?tab=followers)
+
+</div>
+
+<br/>
+
+> Desarrollo software práctico y ligero, sin *bloat* ni dependencias innecesarias: desde extensiones de navegador con cientos de usuarios hasta binarios CLI en Go, apps Android en Kotlin y sistemas web en producción.
+
+---
+
+<div align="center">
+
+### ⚡ Stack & Herramientas
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=js,ts,py,go,kotlin,cpp,html,css,nodejs,git,githubactions,linux&perline=6&theme=dark" alt="Tech Stack" />
+</a>
 
 </div>
 
 ---
 
-### Stack técnico
+### 🚀 Proyectos Destacados *(hacé clic para expandir)*
 
-| Área | Tecnologías |
-| :--- | :--- |
-| **CLI / Sistemas** | `Go` · `Python` · `C++` · `Sockets TCP/IP` |
-| **Web & Extensiones** | `TypeScript` · `JavaScript (Vanilla)` · `HTML5` · `CSS3` · `WebExtensions API` |
-| **Mobile** | `Kotlin` · `Android SDK` |
-| **Visión & Herramientas** | `OpenCV` · `MediaPipe` · `Git` · `GitHub Actions` |
+<details open>
+<summary>🧩 <b>Scribd Downloader Premium</b> — Extensión Chrome & Firefox · <code>230+ ★</code> · <code>6 Releases</code></summary>
+<br/>
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Chrome](https://img.shields.io/badge/Chrome-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![Firefox](https://img.shields.io/badge/Firefox-FF7139?style=flat-square&logo=firefox-browser&logoColor=white)
+![Stars](https://img.shields.io/github/stars/HugoAleOlguin/Scribd-Downloader-Premium?style=flat-square&color=00FF88)
+![Release](https://img.shields.io/github/v/release/HugoAleOlguin/Scribd-Downloader-Premium?style=flat-square&color=0969da)
+
+- Exporta documentos públicos de Scribd a **PDF 100% en el navegador**, sin servidores externos.
+- Incluye modo de escaneo de alta calidad página por página y descarga directa del PDF original cuando está disponible.
+
+[![Ver Repo](https://img.shields.io/badge/Ver_Repositorio-181717?style=flat-square&logo=github)](https://github.com/HugoAleOlguin/Scribd-Downloader-Premium)
+[![Releases](https://img.shields.io/badge/Último_Release-00FF88?style=flat-square&logo=githubactions&logoColor=black)](https://github.com/HugoAleOlguin/Scribd-Downloader-Premium/releases)
+
+</details>
+
+<details>
+<summary>⚡ <b>Anime-CMD (v2.0)</b> — CLI / TUI Nativa · <code>Go + Python</code> · <code>7.5 MB · 27 ms</code></summary>
+<br/>
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MPV](https://img.shields.io/badge/MPV_%2F_VLC-672D73?style=flat-square&logo=vlcmediaplayer&logoColor=white)
+
+- Motor nativo compilado en **Go** (~7.5 MB, arranque en ~27 ms) con TUI integrada sin depender de `fzf` ni navegadores.
+- Búsqueda, selección de episodios y reproducción directa en **MPV / VLC** desde la terminal.
+
+[![Ver Repo](https://img.shields.io/badge/Ver_Repositorio-181717?style=flat-square&logo=github)](https://github.com/HugoAleOlguin/Anime-CMD)
+
+</details>
+
+<details>
+<summary>🦖 <b>Dino Online 1v1</b> — Multijugador PvP en Tiempo Real · <code>TypeScript</code></summary>
+<br/>
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![WebSockets](https://img.shields.io/badge/Real--Time-00FF88?style=flat-square&logo=socketdotio&logoColor=black)
+
+- Adaptación competitiva **1v1 en tiempo real** del clásico Dino de Chrome.
+- Salas sincronizadas, comparación de puntajes en vivo y estado compartido entre jugadores.
+
+[![Ver Repo](https://img.shields.io/badge/Ver_Repositorio-181717?style=flat-square&logo=github)](https://github.com/HugoAleOlguin/Dino-Online-1v1)
+
+</details>
+
+<details>
+<summary>🛒 <b>Despensa Simple El Tato</b> — Gestión Comercial Offline-First · <code>Vanilla JS</code></summary>
+<br/>
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+- Aplicación web en uso real para un comercio minorista: control de **stock, ventas, compras y deudas**.
+- Arquitectura ligera sin frameworks ni backend, con persistencia en `LocalStorage`.
+
+[![Ver Repo](https://img.shields.io/badge/Ver_Repositorio-181717?style=flat-square&logo=github)](https://github.com/HugoAleOlguin/Despensa-Simple-El-Tato)
+
+</details>
+
+<details>
+<summary>🎹 <b>Mano Musical</b> — Instrumento por Visión Artificial · <code>OpenCV + MediaPipe</code></summary>
+<br/>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-FF6F00?style=flat-square&logo=google&logoColor=white)
+
+- Detecta gestos y cantidad de dedos levantados mediante **webcam en tiempo real**.
+- Convierte cada gesto en notas musicales mediante síntesis de audio dinámica.
+
+[![Ver Repo](https://img.shields.io/badge/Ver_Repositorio-181717?style=flat-square&logo=github)](https://github.com/HugoAleOlguin/Mano_Musical)
+
+</details>
+
+<details>
+<summary>🔌 <b>Ruleta Rusa LAN</b> — Juego Multijugador sobre Sockets · <code>Python TCP/IP</code></summary>
+<br/>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Networking](https://img.shields.io/badge/TCP%2FIP_Sockets-FF5722?style=flat-square&logo=gnubash&logoColor=white)
+
+- Implementación cliente-servidor desde cero con **sockets TCP/IP** en Python puro.
+- Manejo de salas en red local, turnos y sincronización de estado entre múltiples clientes.
+
+[![Ver Repo](https://img.shields.io/badge/Ver_Repositorio-181717?style=flat-square&logo=github)](https://github.com/HugoAleOlguin/Ruleta-Rusa-Lan)
+
+</details>
+
+<details>
+<summary>🎵 <b>Cancionero Digital</b> — App Android Nativa · <code>Kotlin</code></summary>
+<br/>
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
+
+- Aplicación móvil nativa en **Kotlin** para organizar, buscar y consultar repertorios musicales en Android.
+
+[![Ver Repo](https://img.shields.io/badge/Ver_Repositorio-181717?style=flat-square&logo=github)](https://github.com/HugoAleOlguin/Cancionero-Digital)
+
+</details>
 
 ---
 
-### Proyectos destacados
+<div align="center">
 
-| Proyecto | Qué resuelve & Arquitectura | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **Scribd Downloader Premium** | Extensión para Chrome y Firefox que exporta documentos públicos de Scribd a PDF 100% en el cliente, con modo escaneo HQ página por página y descarga directa. **230+ ★ · 6 releases.** | `JavaScript` `WebExtensions` | [Repo](https://github.com/HugoAleOlguin/Scribd-Downloader-Premium) · [Releases](https://github.com/HugoAleOlguin/Scribd-Downloader-Premium/releases) |
-| **Anime-CMD (v2.0)** | CLI/TUI nativa compilada en Go (~7.5 MB, arranque en ~27 ms) con interfaz interactiva integrada para buscar y reproducir en MPV/VLC sin navegador. | `Go` `Python` `TUI` | [Repo](https://github.com/HugoAleOlguin/Anime-CMD) |
-| **Dino Online 1v1** | Versión PvP multijugador en tiempo real del Dino de Chrome con salas online y sincronización de puntajes. | `TypeScript` `Multiplayer` | [Repo](https://github.com/HugoAleOlguin/Dino-Online-1v1) |
-| **Despensa Simple El Tato** | Sistema web de gestión comercial (ventas, stock, compras y deudas) en uso real, construido con almacenamiento local sin backend. | `JavaScript` `LocalStorage` | [Repo](https://github.com/HugoAleOlguin/Despensa-Simple-El-Tato) |
-| **Mano Musical** | Instrumento virtual por visión artificial: detecta gestos de la mano por webcam y dispara notas con síntesis de audio dinámica. | `Python` `MediaPipe` `OpenCV` | [Repo](https://github.com/HugoAleOlguin/Mano_Musical) |
-| **Ruleta Rusa LAN** | Juego multijugador en red local implementado desde cero sobre sockets TCP/IP con manejo de salas y turnos. | `Python` `Sockets` | [Repo](https://github.com/HugoAleOlguin/Ruleta-Rusa-Lan) |
-| **Cancionero Digital** | Aplicación móvil nativa para organizar y consultar repertorios musicales desde Android. | `Kotlin` `Android` | [Repo](https://github.com/HugoAleOlguin/Cancionero-Digital) |
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,50:0a2e22,100:0d1117&height=90&section=footer" width="100%" alt="Footer" />
 
-<details>
-<summary><b>Capturas de pantalla</b></summary>
-<br>
-
-| Scribd Downloader Premium | Despensa Simple |
-| :---: | :---: |
-| <img src="https://hugoaleolguin.github.io/assets/screenshots/scribd/scribd%20(1).png" width="360" alt="Scribd Downloader Premium" /> | <img src="https://hugoaleolguin.github.io/assets/screenshots/despensa/despensa%20(1).png" width="360" alt="Despensa Simple" /> |
-
-| Mano Musical | Ruleta Rusa LAN |
-| :---: | :---: |
-| <img src="https://hugoaleolguin.github.io/assets/screenshots/mano/mano (1).png" width="360" alt="Mano Musical" /> | <img src="https://hugoaleolguin.github.io/assets/screenshots/ruleta/ruleta%20(1).png" width="360" alt="Ruleta Rusa LAN" /> |
-
-</details>
+</div>
