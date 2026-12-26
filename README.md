@@ -71,20 +71,6 @@ Versión competitiva multijugador 1v1 en tiempo real inspirada en el clásico Di
 </details>
 
 <details>
-<summary><b>Sistema de Impresión Web</b> — JavaScript · Mobile-First</summary>
-<br>
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-Aplicación web mobile-first orientada a gestionar e imprimir archivos de forma ágil desde dispositivos móviles o escritorio en red local, con selector de páginas, vista previa y prevención de errores.
-
-[**Ver repositorio →**](https://github.com/HugoAleOlguin/sistema-impresion)
-
----
-
-</details>
-
-<details>
 <summary><b>Despensa Simple</b> — JavaScript · HTML · LocalStorage</summary>
 <br>
 
