@@ -82,20 +82,6 @@
 </details>
 
 <details>
-<summary>🗜️ <b>Optimizador Multimedia</b> — Compresor GUI/CLI & Detector SHA-256 · <code>Python + FFmpeg</code></summary>
-<br/>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
-
-- Compresión batch de imágenes, video y audio con **3 niveles ajustables** preservando metadatos de fecha.
-- Detector de archivos duplicados por **hash SHA-256** con interfaz gráfica oscura y modo CLI.
-
-[![Ver Repo](https://img.shields.io/badge/Ver_Repositorio-181717?style=flat-square&logo=github)](https://github.com/HugoAleOlguin/optimizador-multimedia)
-
-</details>
-
-<details>
 <summary>🎸 <b>UKEREC</b> — Reconocedor de Acordes en Tiempo Real · <code>Python DSP</code> · <code>&lt;100 ms</code></summary>
 <br/>
 
